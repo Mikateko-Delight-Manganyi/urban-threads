@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Urban Threads | Streetwear for Every Vibe</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container">
+      <a class="logo" href="index.html">Urban Threads</a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="cart.html">Cart <span class="badge" id="cartCount">0</span></a>
+        <a href="login.html" id="authLink">Login</a>
+        <span class="user-pill" id="userDisplay">Guest</span>
+        <button class="btn btn-small btn-outline hidden" id="logoutBtn">Logout</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero hero-vibrant">
+      <div class="hero-glow hero-glow-1"></div>
+      <div class="hero-glow hero-glow-2"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">TRENDING STREETWEAR</p>
+          <h1>Own the street. <span class="gradient-text">Wear the vibe.</span></h1>
+          <p class="hero-text">
+            Discover bold hoodies, graphic tees, fresh sneakers, and accessories
+            designed for young adults who want style, comfort, and attitude in one place.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="shop.html">Shop Now</a>
+            <a class="btn btn-outline" href="login.html">Join Urban Threads</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-pill">
+              <strong>11+</strong>
+              <span>Products</span>
+            </div>
+            <div class="stat-pill">
+              <strong>4</strong>
+              <span>Categories</span>
+            </div>
+            <div class="stat-pill">
+              <strong>100%</strong>
+              <span>Street Style</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="hero-card-top">
+            <span class="pill-new">New Drop</span>
+            <span class="pill-discount">Hot Picks</span>
+          </div>
+
+          <div class="hero-card-content">
+            <h3>Featured Categories</h3>
+            <div class="category-grid">
+              <a href="shop.html?category=Hoodies" class="category-tile tile-blue">
+                <span>🔥</span>
+                <p>Hoodies</p>
+              </a>
+              <a href="shop.html?category=T-shirts" class="category-tile tile-pink">
+                <span>🖤</span>
+                <p>T-Shirts</p>
+              </a>
+              <a href="shop.html?category=Sneakers" class="category-tile tile-orange">
+                <span>👟</span>
+                <p>Sneakers</p>
+              </a>
+              <a href="shop.html?category=Accessories" class="category-tile tile-green">
+                <span>✨</span>
+                <p>Accessories</p>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="promo-strip">
+      <div class="container promo-strip-inner">
+        <span>⚡ New streetwear arrivals every week</span>
+        <span>🚚 Easy shopping experience</span>
+        <span>🔐 Secure login with Firebase</span>
+        <span>🛒 Dynamic cart and checkout</span>
+      </div>
+    </section>
+
+    <section class="container section">
+  <div class="section-header">
+    <div>
+      <p class="eyebrow">FEATURED PRODUCTS</p>
+      <h2>Fresh picks from Urban Threads</h2>
+      <p class="section-subtext">A quick look at some of our best streetwear items.</p>
+    </div>
+    <a class="btn btn-outline" href="shop.html">View All</a>
+  </div>
+
+  <div class="status-banner hidden" id="featuredMessage"></div>
+  <section class="products-grid" id="featuredProducts"></section>
+</section>
+
+    <section class="container section">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow">WHY SHOP HERE</p>
+          <h2>Simple, stylish, and student-friendly.</h2>
+        </div>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature-card">
+          <div class="feature-icon">🛍️</div>
+          <h3>Dynamic Products</h3>
+          <p>All product information is loaded from Firebase Firestore in real time.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">🔐</div>
+          <h3>Secure Accounts</h3>
+          <p>Users can sign up, log in, and log out using Firebase Authentication.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">🛒</div>
+          <h3>Smart Cart</h3>
+          <p>Each logged-in user gets a personal shopping cart with totals and quantity controls.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="container section new-drop-section">
+      <div class="new-drop-card">
+        <div>
+          <p class="eyebrow">LIMITED DROP</p>
+          <h2>Streetwear that matches your energy.</h2>
+          <p>
+            Browse oversized fits, clean essentials, and standout pieces built for everyday confidence.
+          </p>
+        </div>
+        <a class="btn btn-primary" href="shop.html">Explore Collection</a>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="js/app.js"></script>
+  <script type="module" src="js/app.js"></script>
+  <script type="module" src="js/featured.js"></script>
+</body>
+</html>

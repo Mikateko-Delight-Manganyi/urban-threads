@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Oversized Hoodie",
+    "price": 49.99,
+    "category": "Hoodies",
+    "description": "Soft cotton hoodie in oversized fit.",
+    "imageURL": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "name": "Graphic Tee",
+    "price": 24.99,
+    "category": "T-shirts",
+    "description": "Relaxed fit T-shirt with urban back print.",
+    "imageURL": "https://images.unsplash.com/photo-1527719327859-c6ce80353573?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "name": "Chunky Sneakers",
+    "price": 79.99,
+    "category": "Sneakers",
+    "description": "Street-ready sneakers with cushioned support.",
+    "imageURL": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "name": "Crossbody Bag",
+    "price": 34.99,
+    "category": "Accessories",
+    "description": "Compact carry bag with adjustable strap.",
+    "imageURL": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80"
+  }
+]
